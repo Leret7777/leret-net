@@ -2,6 +2,12 @@
 
 Newest first. One short entry per daily run, in plain English.
 
+## 2026-12-17 (scheduled run)
+
+- Health check: build passes. Two Substack links (leret1.substack.com and its subscribe page) returned 404 today, though they were fine yesterday, so I left them in place in case it's a one-off.
+- Manchester Fashion Week note still has no photos, so it stays. Substack feeds still blocked (404/422); the only YouTube video is already on the site. No new post.
+- Design step 5 (polish pass) not started; nothing small needed fixing.
+
 ## 2026-12-16 (second scheduled run)
 
 - Health check: build and checks pass, all 22 external links fine.
