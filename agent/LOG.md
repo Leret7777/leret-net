@@ -2,6 +2,12 @@
 
 Newest first. One short entry per daily run, in plain English.
 
+## 2026-12-18 (scheduled run)
+
+- Health check: build and checks pass, all 22 external links fine (the Substack links are back today).
+- Manchester Fashion Week note still has no photos, so it stays. Substack feeds still blocked (403/422); the only YouTube video is already on the site. No new post.
+- Design step 5 (polish pass) not started; nothing small needed fixing.
+
 ## 2026-12-17 (scheduled run)
 
 - Health check: build passes. Two Substack links (leret1.substack.com and its subscribe page) returned 404 today, though they were fine yesterday, so I left them in place in case it's a one-off.
@@ -359,36 +365,3 @@ Newest first. One short entry per daily run, in plain English.
 - Inbox: Fashion Week and Sophie test shoot notes still have no photos, so I left them in place.
 - No new post: Substack feed still 403; the only YouTube video is already on the site.
 - Design step 8: added a "Find me *elsewhere.*" list on the homepage (LinkedIn, Substack, YouTube, GitHub, Instagram, each with a ↗). It replaces the small link row in the contact section, which repeated the same links. Steps 4 and 6 stay blocked (see NEEDS).
-
-## 2026-10-20
-
-- Health check: no problems, external links fine.
-- Inbox: Fashion Week and Sophie test shoot notes still have no photos, so I left them in place.
-- New post: Leret's YouTube video "i finally did it" (2020) is now on the site with the video embedded. The video gives no clear topic, so I filed it under commercial; it's easy to switch to modelling. Substack feed still returns 403 (third day running).
-- Design step 7: the contact section now has three numbered options with pre-filled emails: modelling bookings (to Francesca), speaking and community, everything else. Works in both themes and on phones.
-- Skipped step 4 (pinned posts): it needs a change to `build.py`, which I can't edit. Step 6 is skipped until Leret says where and when a homepage photo was taken.
-
-## 2026-10-19
-
-- Health check: only the known Subscribe placeholder form ID (already listed for Leret). External links fine.
-- Inbox: the Manchester Fashion Week and Sophie test shoot notes are still waiting for their photos, so I left them in place.
-- Substack feed returned 403 again and the YouTube page still shows no channel ID, so no new post. Both have now failed two days running.
-- Design step 3: homepage sections now have headings with an italic accent word ("Latest *writing.*", "Get in *touch.*"), in both themes and on phones.
-
-## 2026-10-18 — second run
-
-- Health check: only the known Subscribe placeholder form ID (already listed for Leret). External links fine.
-- Inbox: Leret's Brother Models headshots arrived. Resized 17 into `src/images/headshots/`, used two (front and side) on the About page in place of the drawings, with alt text and a "Photos: Brother Models" credit. Note moved to `inbox/done/`. The other 15 are ready for the homepage photo and modelling grid (roadmap 5 and 6).
-- Design step 2: added a small top menu (Writing, Modelling, About, Contact) beside the theme toggle; it shrinks for phones.
-- Substack and YouTube: no new post today (inbox work took priority).
-- Problem: I couldn't delete the full-size originals left in `inbox/photos/` (the shell asked for approval). They are removed from git's index but still on disk; please delete that folder.
-
-## 2026-10-18 — first daily run
-
-- Health check: only issue is the Subscribe box's placeholder form ID (in build.py, already listed for Leret). Nothing else broken.
-- Inbox empty. Substack feed returned 403 and the YouTube page showed no channel ID, so no new post; will retry tomorrow.
-- Design step 1: replaced the homepage tagline with a short first-person hello, with "commercial" and "modelling" as links. The all-posts page has no tag filter yet, so both links currently open the full list.
-
-## 2026-10-18 — set up
-
-- Site agent installed. It runs every morning and publishes on its own.
