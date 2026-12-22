@@ -2,6 +2,12 @@
 
 Newest first. One short entry per daily run, in plain English.
 
+## 2026-12-22 (scheduled run)
+
+- Health check: build and checks pass, all 22 external links fine.
+- Manchester Fashion Week note still has no photos, so it stays. Substack feeds still blocked (403/422); the only YouTube video is already on the site. No new post.
+- Design step 5 (polish pass) not started; nothing small needed fixing.
+
 ## 2026-12-21 (scheduled run)
 
 - Health check: build and checks pass, all 22 external links fine.
@@ -357,29 +363,3 @@ Newest first. One short entry per daily run, in plain English.
 - Manchester Fashion Week note still has no photos, so it stays. Substack still 403; the only YouTube video is already on the site. No new post.
 - Design step 5 (polish pass) not started; nothing small needed fixing.
 
-## 2026-10-22 (scheduled run)
-
-- Health check: build and checks pass, external links fine.
-- Fact update from Leret applied: the degree now reads "BSc Business Administration and Management" (About page, the AI automation post, SOURCES.md), and the cybersecurity role is "Security Product Manager" without "intern" (About page, SOURCES.md). Note moved to `inbox/done/`.
-- Manchester Fashion Week note still has no photos, so it stays. Substack still 403; the only YouTube video is already on the site. No new post.
-- Design step 5 (polish pass) not started today; nothing small needed fixing, and the check found no problems.
-
-## 2026-10-21 (scheduled run, evening)
-
-- Health check: build and checks pass, external links fine.
-- Inbox: the Manchester Fashion Week note still has no photos, so it stays. Substack still 403; the only YouTube video is already on the site. No new post.
-- Design step 4 (masonry photo wall) not started: I couldn't read the photos' pixel sizes (the commands that do it needed an approval nobody could give), and the step needs them for each image's width and height. Left unticked so tomorrow's run can pick it up. Nothing on the site changed.
-
-## 2026-10-21 (scheduled run)
-
-- Health check: no problems at the start; external links fine.
-- New post: "Test shoot with Sophie", a photo gallery with Sophie Jouvenaar, Neave and Lethabo Kgope credited and linked as the note asked. Resized the 25 photos into `src/images/modeling/sophie-test-shoot/`; the post uses 13 of them. Note moved to `inbox/done/`; the full-size originals stay in `inbox/` for the safety check to clear.
-- Design step 3: put three of the test-shoot photos at the top of the homepage photo wall (credited) and four in "Recent work" on the Modelling Portfolio. Ticked off.
-- Manchester Fashion Week note: still no photos, left in place. Substack feed still 403; the only YouTube video is already on the site.
-
-## 2026-10-21 (earlier)
-
-- Health check: no problems, external links fine.
-- Inbox: Fashion Week and Sophie test shoot notes still have no photos, so I left them in place.
-- No new post: Substack feed still 403; the only YouTube video is already on the site.
-- Design step 8: added a "Find me *elsewhere.*" list on the homepage (LinkedIn, Substack, YouTube, GitHub, Instagram, each with a ↗). It replaces the small link row in the contact section, which repeated the same links. Steps 4 and 6 stay blocked (see NEEDS).
