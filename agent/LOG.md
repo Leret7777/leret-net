@@ -2,6 +2,12 @@
 
 Newest first. One short entry per daily run, in plain English.
 
+## 2026-12-28 (scheduled run)
+
+- Health check: build and checks pass, all 22 external links fine (the Substack links that failed yesterday work again, so I've kept them).
+- Manchester Fashion Week note still has no photos, so it stays. Substack feeds still blocked (403/422); the only YouTube video is already on the site. No new post.
+- Design step 5 (polish pass) not started; nothing small needed fixing.
+
 ## 2026-12-27 (scheduled run)
 
 - Health check: build passes. Two external links failed today (leret1.substack.com and its /subscribe page, both 404). They passed yesterday, so I've left them in place and will remove them only if they fail again tomorrow.
@@ -353,24 +359,6 @@ Newest first. One short entry per daily run, in plain English.
 ## 2026-10-29 (scheduled run)
 
 - Health check: build passes. One external link (the Creative Head magazine page on the Featured in page) timed out; it was fine yesterday, so I left it and will see if it fails again tomorrow.
-- Manchester Fashion Week note still has no photos, so it stays. Substack still 403; the only YouTube video is already on the site. No new post.
-- Design step 5 (polish pass) not started; nothing small needed fixing.
-
-## 2026-10-28 (scheduled run)
-
-- Health check: build and checks pass, external links fine.
-- Manchester Fashion Week note still has no photos, so it stays. Substack still 403; the only YouTube video is already on the site. No new post.
-- Design step 5 (polish pass) not started; nothing small needed fixing.
-
-## 2026-10-27 (scheduled run)
-
-- Health check: build and checks pass, external links fine.
-- Manchester Fashion Week note still has no photos, so it stays. Substack still 403; the only YouTube video is already on the site. No new post.
-- Design step 5 (polish pass) not started; nothing small needed fixing.
-
-## 2026-10-26 (scheduled run)
-
-- Health check: build and checks pass, external links fine.
 - Manchester Fashion Week note still has no photos, so it stays. Substack still 403; the only YouTube video is already on the site. No new post.
 - Design step 5 (polish pass) not started; nothing small needed fixing.
 
