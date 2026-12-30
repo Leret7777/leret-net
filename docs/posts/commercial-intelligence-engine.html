@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I Built an Engine That Starts From the Revenue Target — Leret</title>
+  <meta name="description" content="Leret's open-source commercial intelligence engine: it starts from a revenue target, works out where a business stands, and helps decide what to do next.">
+  <link rel="icon" href="/images/lm-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=eda8ae9c68">
+</head>
+<body>
+<!-- Shared left column, on every page. build.py puts this where each
+     page says NAV, and the closing tags (partials/footer.html) where it
+     says FOOTER, so each page's own content lands on the right. There's
+     deliberately no menu: the list of posts is the navigation, and
+     LERET goes back to the photos. -->
+<div class="split">
+  <aside class="split__words">
+    <header class="split__intro">
+      <p class="wordmark"><a href="/" aria-label="Leret, home">LERET</a></p>
+      <p class="split__lede">
+        I'm Leret Mutkut, an editorial and campaign model based in
+        Manchester. By day I build AI automation for commercial and sales
+        teams.
+      </p>
+      <p class="split__pages">
+        <a href="/about.html">About me</a>
+        <a href="/featured.html">Featured in</a>
+      </p>
+    </header>
+
+    <nav class="split__writing" aria-label="Writing">
+      <h2>Writing</h2>
+      <ul class="titles">
+        <li><a href="/posts/commercial-intelligence-engine.html" title="I Built an Engine That Starts From the Revenue Target">I Built an Engine That Starts From the Revenue Target</a><span class="titles__date">Dec 2026</span></li>
+        <li><a href="/posts/returning-your-old-ee-kit.html" title="Returning Your Old EE Kit (Video)">Returning Your Old EE Kit (Video)</a><span class="titles__date">Dec 2026</span></li>
+        <li><a href="/posts/test-shoot-with-sophie.html" title="Test shoot with Sophie">Test shoot with Sophie</a><span class="titles__date">Oct 2026</span></li>
+        <li><a href="/posts/an-agent-that-looks-after-this-site.html" title="I Built an Agent to Look After This Website">I Built an Agent to Look After This Website</a><span class="titles__date">Oct 2026</span></li>
+        <li><a href="/posts/documenting-dashboards-automatically.html" title="Teaching a Tool to Document Hundreds of Dashboards">Teaching a Tool to Document Hundreds of Dashboards</a><span class="titles__date">Oct 2026</span></li>
+        <li><a href="/posts/modelling-portfolio.html" title="Modelling Portfolio">Modelling Portfolio</a><span class="titles__date">Oct 2026</span></li>
+        <li><a href="/posts/my-first-agent-skill.html" title="I Published My First Agent Skill">I Published My First Agent Skill</a><span class="titles__date">Sep 2026</span></li>
+        <li><a href="/posts/mind-the-gap-open-mic.html" title="Mind the Gap: Our First Open Mic Night">Mind the Gap: Our First Open Mic Night</a><span class="titles__date">May 2026</span></li>
+        <li><a href="/posts/ai-automation-for-commercial-teams.html" title="What I Actually Do: AI Automation for Commercial Teams">What I Actually Do: AI Automation for Commercial Teams</a><span class="titles__date">Mar 2026</span></li>
+        <li><a href="/posts/building-this-site.html" title="Building This Site From Scratch, By Hand">Building This Site From Scratch, By Hand</a><span class="titles__date">Feb 2026</span></li>
+        <li><a href="/posts/what-i-do-and-why.html" title="What I Do, and Why This Site Mixes Two Careers">What I Do, and Why This Site Mixes Two Careers</a><span class="titles__date">Jan 2026</span></li>
+        <li><a href="/posts/organising-gdg-cloud-manchester.html" title="Organising GDG Cloud Manchester">Organising GDG Cloud Manchester</a><span class="titles__date">Sep 2025</span></li>
+        <li><a href="/posts/i-finally-did-it.html" title="I Finally Did It (Video)">I Finally Did It (Video)</a><span class="titles__date">May 2020</span></li>
+      </ul>
+    </nav>
+
+    <footer class="split__contact" id="contact">
+      <h2>Contact</h2>
+      <p>Bookings: <a href="mailto:francesca@brothermodels.com?subject=Booking%20enquiry%20%E2%80%94%20Leret">francesca@brothermodels.com</a></p>
+      <p>Everything else: <a href="mailto:leretmutkut@gmail.com?subject=Hello%20Leret">leretmutkut@gmail.com</a></p>
+      <p class="split__links">
+        <a href="https://www.instagram.com/leret.pm/">Instagram</a>
+        <a href="https://www.linkedin.com/in/leretmutkut/">LinkedIn</a>
+        <a href="https://leret1.substack.com">Substack</a>
+        <a href="https://www.youtube.com/@leret2845">YouTube</a>
+      </p>
+      <p class="visitor-count" id="visitorCount" hidden></p>
+    </footer>
+  </aside>
+
+  <div class="split__content">
+
+
+<main class="post-main">
+  <section class="hero">
+    <div class="wrap post-body">
+      <p class="post-meta"><span class="post-cat">commercial</span> &middot; <span class="read-time">2 min read</span> &middot; <span class="post-date-text">30 December 2026</span></p>
+      <h1>I Built an Engine That Starts From the Revenue Target</h1>
+
+      <p>
+        A lot of what I build lives on my GitHub, and until now this site
+        has barely mentioned it. So here's the project I've spent December
+        on: the commercial intelligence engine.
+      </p>
+      <p>
+        You give it a revenue target and your data. It works out where you
+        stand, then works back to what you should do next.
+      </p>
+
+      <h2>What it told a made-up business</h2>
+      <p>
+        I test it on an invented business: a creator who sells
+        subscriptions, templates, sponsorships and consulting, and wants to
+        make £100,000 in 2027. The engine's answer was "too ambitious on
+        current evidence":
+      </p>
+      <ul>
+        <li>About £43,880 can be expected from what the business already
+          has, which leaves a gap of £56,120.</li>
+        <li>One client, worth £33,000 a year, has said they're leaving, so
+          the engine leaves that money out.</li>
+        <li>Selling more of what already sells closes most of the gap, but
+          £12,240 is still missing.</li>
+        <li>To cover the rest, the business has to sell something it has
+          never sold before, such as advising. The first step is one small
+          sale.</li>
+      </ul>
+      <p>
+        That last point matters most to me. "Too ambitious" isn't useful on
+        its own. You also need to know what would have to change.
+      </p>
+
+      <h2>The AI decides, the code counts</h2>
+      <p>
+        AI models are good at weighing things up and unreliable with
+        numbers, so I split the work. Ordinary code calculates every amount
+        and every hour. An AI model reads the results and chooses the
+        actions, and it has to point to evidence for each one.
+      </p>
+      <p>
+        The code then checks those choices. If an action relies on evidence
+        that doesn't exist, or needs more hours than you have, it's turned
+        down and you're told why. Later runs look at whether each action
+        worked, and that shapes the next set of decisions.
+      </p>
+      <p>
+        You can plug in the AI model you prefer, including one running on
+        your own computer.
+      </p>
+
+      <h2>Where it is now</h2>
+      <p>
+        This is version 2, and it still runs on made-up data while I prove
+        the core works. I hid 20 situations with known answers in that data,
+        such as a customer who has paused rather than left, and I check the
+        engine against them. It gets them right. Real data is the harder
+        test, and that comes next.
+      </p>
+
+      <h2>Try it</h2>
+      <p>
+        The code is free and open source:
+        <a href="https://github.com/Leret7777/commercial-intelligence-engine">commercial-intelligence-engine on GitHub</a>.
+      </p>
+      <p>
+        If you'd rather not run any code, start with the
+        <a href="https://github.com/Leret7777/commercial-intelligence-skills">commercial intelligence skills</a>.
+        They're written instructions that teach an AI assistant the same
+        method, and most of them work without the engine.
+      </p>
+    </div>
+  </section>
+</main>
+
+<aside class="subscribe">
+    <p class="subscribe__eyebrow">Subscribe to Leret</p>
+    <p class="subscribe__body">New posts on commercial systems and modelling work, straight to your inbox through my Substack.</p>
+    <a class="subscribe__btn" href="https://leret1.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a>
+  </aside>
+  </div><!-- /split__content -->
+</div><!-- /split -->
+
+<script src="/script.js?v=8efd46196d"></script>
+</body>
+</html>

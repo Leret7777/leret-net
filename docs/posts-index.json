@@ -1,5 +1,17 @@
 [
   {
+    "title": "I Built an Engine That Starts From the Revenue Target",
+    "date": "2026-12-30",
+    "tags": [
+      "commercial"
+    ],
+    "category": "commercial",
+    "image": "",
+    "url": "/posts/commercial-intelligence-engine.html",
+    "excerpt": "Give it a target and your data, and it works back to what to do next. It's open source, and it will tell you when the target isn't realistic.",
+    "read_minutes": 2
+  },
+  {
     "title": "Returning Your Old EE Kit (Video)",
     "date": "2026-12-30",
     "tags": [
