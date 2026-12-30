@@ -19,7 +19,13 @@ skips anything blank.
 Only projects listed here get written about on the site. One per line:
 repository link, then a dash and one line on what it is.
 
-- 
+- https://github.com/Leret7777/commercial-intelligence-skills - skills that
+  teach an AI assistant how to do commercial work, with or without the engine
+  below. My first skill already has a post (3 Sep 2026); write about the wider
+  library, not that skill again.
+- https://github.com/Leret7777/commercial-intelligence-engine - works back from
+  a revenue target to what to do next. Already on the site (30 Dec 2026), so
+  don't write the same introduction again; only post about something new.
 
 ## Facts about me the agent may use
 
