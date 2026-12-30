@@ -12,6 +12,18 @@
     "read_minutes": 2
   },
   {
+    "title": "My Kaggle Competitions",
+    "date": "2026-12-30",
+    "tags": [
+      "commercial"
+    ],
+    "category": "commercial",
+    "image": "",
+    "url": "/posts/kaggle-competitions.html",
+    "excerpt": "The data and AI competitions I've entered, and what my first scored entry says about why people leave their jobs.",
+    "read_minutes": 2
+  },
+  {
     "title": "Returning Your Old EE Kit (Video)",
     "date": "2026-12-30",
     "tags": [
