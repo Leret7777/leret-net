@@ -1,5 +1,17 @@
 [
   {
+    "title": "A Library of Skills for Commercial Work",
+    "date": "2026-12-31",
+    "tags": [
+      "commercial"
+    ],
+    "category": "commercial",
+    "image": "",
+    "url": "/posts/commercial-intelligence-skills-library.html",
+    "excerpt": "42 free instructions that teach an AI assistant how to do commercial work. Most of them need no code at all.",
+    "read_minutes": 1
+  },
+  {
     "title": "I Built an Engine That Starts From the Revenue Target",
     "date": "2026-12-30",
     "tags": [

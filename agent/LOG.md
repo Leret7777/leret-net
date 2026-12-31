@@ -2,6 +2,13 @@
 
 Newest first. One short entry per daily run, in plain English.
 
+## 2026-12-31 (scheduled run)
+
+- Health check: build passes. Five Kaggle links (404) and one Creative Head magazine link (timeout) failed externally. They are new and weren't in yesterday's log, so I've kept them and will only remove any that fail again tomorrow.
+- Manchester Fashion Week note still has no photos, so it stays. Substack feeds still blocked (403/422); the only YouTube video is already on the site.
+- New post from the skills repository README: "A Library of Skills for Commercial Work" (the wider library, not the first skill again).
+- Design step 5 (polish pass) not started; nothing small needed fixing.
+
 ## 2026-12-30 (scheduled run)
 
 - Health check: build and checks pass, all 22 external links fine.
@@ -353,17 +360,5 @@ Newest first. One short entry per daily run, in plain English.
 ## 2026-11-01 (scheduled run)
 
 - Health check: build and checks pass, all 22 external links fine.
-- Manchester Fashion Week note still has no photos, so it stays. Substack direct feed still 403 and the relay feed has no posts; the only YouTube video is already on the site. No new post.
-- Design step 5 (polish pass) not started; nothing small needed fixing.
-
-## 2026-10-31 (scheduled run)
-
-- Health check: build and checks pass, all 22 external links fine.
-- Manchester Fashion Week note still has no photos, so it stays. Substack direct feed still 403 and the relay feed has no posts; the only YouTube video is already on the site. No new post.
-- Design step 5 (polish pass) not started; nothing small needed fixing.
-
-## 2026-10-30 (scheduled run)
-
-- Health check: build and checks pass, external links fine (the Creative Head link that timed out yesterday is fine again).
 - Manchester Fashion Week note still has no photos, so it stays. Substack direct feed still 403 and the relay feed has no posts; the only YouTube video is already on the site. No new post.
 - Design step 5 (polish pass) not started; nothing small needed fixing.
